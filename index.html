@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For my love 💗</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- FLOATING HEARTS -->
+<span class="floating" style="left:5%">💗</span>
+<span class="floating" style="left:15%">💖</span>
+<span class="floating" style="left:25%">💕</span>
+<span class="floating" style="left:35%">💞</span>
+<span class="floating" style="left:45%">💘</span>
+<span class="floating" style="left:55%">💗</span>
+<span class="floating" style="left:65%">💖</span>
+<span class="floating" style="left:75%">💕</span>
+<span class="floating" style="left:85%">💞</span>
+<span class="floating" style="left:95%">💘</span>
+
+<!-- TEMPLATE PAGE -->
+<section id="l1">
+  <div class="side left"><img src="photo16.jpg"></div>
+
+  <div class="card">
+    <h1>Hey <span class="pink">khushiii</span></h1>
+    <p class="soft">Don’t rush this, let the song play then go ahead okie?</p>
+    <button onclick="go(2)">okie</button>
+  </div>
+
+  <div class="side right"><img src="photo15.jpg"></div>
+</section>
+
+<section id="l2" class="hidden">
+  <div class="side left"><img src="photo2.png"></div>
+
+  <div class="card">
+    <p>You're the most<br>beautiful and adorable<span class="pink"></span> girl in the world</p>
+    <div class="photo"><img src="photo8.jpeg"></div>
+    <button onclick="go(3)">facts</button>
+  </div>
+
+  <div class="side right"><img src="photo.jpeg"></div>
+</section>
+
+<section id="l3" class="hidden">
+
+
+  <div class="card">
+    <p>youre really precious to me and i love you so much</p>
+    <p>At first, it was just conversations.</p>
+    <div class="photo"><img src="photo12.jpeg"></div>
+    <button onclick="go(4)">next</button>
+  </div>
+
+
+</section>
+
+<section id="l4" class="hidden">
+  <div class="side left"><img src="photo10.jpg"></div>
+
+  <div class="card">
+    <p>Somewhere along the way,<br>you became important.</p>
+    <div class="photo"><img src="photo3.jpg"></div>
+    <p class="tiny">a part of my prayers, a part of my day
+      apke jokes, apki baatein, aapki naarazi, apko manana, all of this means the world to me
+    </p>
+    <button onclick="go(5)">next</button>
+  </div>
+
+  <div class="side right"><img src="photo11.jpg"></div>
+</section>
+
+<section id="l5" class="hidden">
+
+
+  <div class="card heartbeat">
+    <p class="soft">Can i please ask you a question.</p>
+    <p>this is the first time ill ever ask anyone this.</p>
+    <div class="photo"><img src="photo13.jpg"></div>
+    <button onclick="go(6)">okay</button>
+  </div>
+
+
+</section>
+
+<section id="l6" class="hidden">
+
+
+  <div class="card heartbeat">
+    <h1>Will you be my <span class="pink">Valentine</span>? 💗</h1>
+    <div class="photo"><img src="photo5.jpg"></div>
+    <button onclick="go(7)">Yes</button>
+    <button id="noBtn" class="alt">No</button>
+  </div>
+
+</section>
+
+<section id="l7" class="hidden">
+
+
+  <div class="card">
+    <img id="cat" src="cat.gif">
+    <p class="soft">YAYYYYY OMGG hehee
+      I have something for you
+    </p>
+    <button onclick="go(8)">show me</button>
+  </div>
+
+</section>
+
+<section id="l8" class="hidden">
+
+  <div class="card heartbeat">
+    <h1>Thank you my love 😸</h1>
+    <p>This is how i see <span class="pink"> us</span>.</p>
+    <div class="photo"><img src="photo4.jpg"></div>
+
+    <a
+  href="https://open.spotify.com/playlist/6LueiGiKrPBlQp0mwHDJT7?si=a331f199655f4e83&pt=e443161611854ee0ffe38fe677cbdfe4"
+  target="_blank"
+  class="spotify-btn"
+>
+  <span class="icon">🎧</span>
+  our playlist
+</a>
+
+
+    <button onclick="go(9)">next</button>
+  </div>
+
+</section>
+
+<section id="l9" class="hidden">
+  <div class="side left"><img src="photo17.jpg"></div>
+
+  <div class="card">
+    <p class="soft">
+      I care a lot about you.<br><br>
+      If you could see yourself with my eyes,
+      you'd fall in love with yourself just like i did.
+    </p>
+    <div class="photo"><img src="photo7.jpg"></div>
+    <button onclick="go(10)">next</button>
+  </div>
+
+  <div class="side right"><img src="photo18.jpg"></div>
+</section>
+
+<section id="l10" class="hidden">
+  <div class="side left"><img src="photo6.jpg"></div>
+
+  <div class="card heartbeat">
+    <p class="soft">
+      I want to love you like ive never loved before,
+      and like ill never love again,
+      because youre my first and only.<br><br>
+      as long as you need me, im here for you 🫶
+    </p>
+    <p class="tiny">ill always be just a text or call away</p>
+  </div>
+
+  <div class="side right"><img src="photo9.jpg"></div>
+</section>
+
+<!-- MUSIC BAR -->
+<div id="musicBar">
+  🎶 so high school
+  <button onclick="toggleMusic()">⏸</button>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="so_high_school.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+let started = false;
+
+document.addEventListener("click", () => {
+  if(!started){
+    music.volume = 0.5;
+    music.play().catch(()=>{});
+    started = true;
+  }
+});
+
+function toggleMusic(){
+  if(music.paused){
+    music.play();
+    document.querySelector("#musicBar button").innerText="⏸";
+  } else {
+    music.pause();
+    document.querySelector("#musicBar button").innerText="▶";
+  }
+}
+
+function go(n){
+  document.querySelectorAll("section").forEach(s=>s.classList.add("hidden"));
+  document.getElementById("l"+n).classList.remove("hidden");
+  if(n===7) document.getElementById("cat").classList.add("show");
+}
+
+let noCount = 0;
+let canChange = true;
+
+const noBtn = document.getElementById("noBtn");
+const texts = [
+  "No",
+  "sachi ):",
+  "Hmm…",
+  "firse soch loo",
+  "pleaseee",
+  "):"
+];
+
+noBtn?.addEventListener("mouseenter", () => {
+  if (!canChange) return;
+
+  canChange = false;
+
+  noBtn.innerText = texts[Math.min(noCount, texts.length - 1)];
+
+  // visual changes (smooth + readable)
+  noBtn.style.transform = `scale(${1 - noCount * 0.1}) translateY(-2px)`;
+  noBtn.style.opacity = `${1 - noCount * 0.12}`;
+
+  noCount++;
+
+  // cooldown so it can't spam
+  setTimeout(() => {
+    canChange = true;
+  }, 500); // half a second feels perfect
+
+  // fully disappear at the end
+  if (noCount >= texts.length) {
+    setTimeout(() => {
+      noBtn.style.pointerEvents = "none";
+      noBtn.style.opacity = "0";
+    }, 400);
+  }
+});
+
+</script>
+
+</body>
+</html>
